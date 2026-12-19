@@ -29,7 +29,7 @@ const STEPS = [
   { h: 'Detail', p: GATED
     ? 'Pick team colors, write the highlights, say how each season ended. Add a photo and have it drawn in the house style, like George, in every team\'s colors.'
     : 'Pick a stock and your team colors, write the highlights, say how each season ended. Add a photo and have it drawn to match, like George, in every team\'s colors.' },
-  { h: 'Share', p: 'Turn on your page at careercards.app/u/you. Only the career goes out. The job hunt stays with you.' },
+  { h: 'Share', p: <>Every pack got its own page, with the career on it and the job hunt left off. Sharing is retired now, but <a href="/u/tzeruk">mine is still up</a>.</> },
 ];
 
 /** The two stocks, as the picker in the app names them. */
