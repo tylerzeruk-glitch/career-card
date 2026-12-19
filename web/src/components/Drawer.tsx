@@ -331,7 +331,7 @@ function PortraitPicker() {
         <div className="pt-side">
           <div className="pt-actions">
             <button type="button" className="btn sm" disabled={!!busy} onClick={() => fileRef.current?.click()}>Choose a photo</button><input ref={fileRef} type="file" accept="image/*" onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) take(f); }} />
-            <button type="button" className="btn sm" disabled={!linkedinOn || !user || !!busy} title={liTitle} onClick={linkedin}>{LinkedInMark} Use my LinkedIn photo</button>
+            {linkedinOn && user && <button type="button" className="btn sm" disabled={!!busy} title={liTitle} onClick={linkedin}>{LinkedInMark} Use my LinkedIn photo</button>}
             {p.avatar && <button type="button" className="btn sm" disabled={!!busy} onClick={remove}>Remove</button>}
           </div>
           {user && p.photo && !takes.length && (
@@ -343,7 +343,6 @@ function PortraitPicker() {
           <span className="help">{msg || (user && p.photo
             ? (standIn ? 'Your riso portrait is standing in on these cards. ' : '') + (chrome ? 'The model redraws your photo as 90s trading-card art like George\'s: brush ink, halftone dots, shades. Four takes, pick one.' : 'The model redraws your photo as a riso print like George\'s: four takes, pick one.') + ' Each deal is a few cents, so there is a daily limit.'
             : 'A headshot works best: face the camera, plain background. Drop one on the square or choose a file; it is cropped to the center.')}</span>
-          {!user && <span className="help nudge"><b>Sign in</b> and your photo gets drawn like George&apos;s: {chrome ? '90s trading-card art for this stock' : 'a riso portrait in every team\'s colors'}. <a href="/login">Sign in</a></span>}
         </div>
       </div>
       {takes.length > 0 && (
@@ -557,7 +556,7 @@ function SharePanel() {
           {slug && visibility !== 'private' && <div className="page-links"><a className="btn open" href={path} target="_blank" rel="noopener">Open your page ↗</a><button className="btn open" type="button" onClick={copyLink}>{copied ? 'Copied' : 'Copy link'}</button></div>}
         </div>
       ) : (
-        <p style={{ color: 'var(--ink-2)', fontSize: 13.5, margin: 0 }}>Sign in to give your card an address you can send to people. <a href="/login">Sign in</a></p>
+        <p style={{ color: 'var(--ink-2)', fontSize: 13.5, margin: 0 }}>CareerCards is retired, so pages can&apos;t be shared any more.</p>
       )}
       </section>
     </section>

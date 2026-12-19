@@ -18,7 +18,7 @@ function Preview() {
   const pub = () => { const s = loadLocal()?.state ?? sampleState(); return { ...s, events: [] }; };
   const body = page === 'app' ? <CareerCardApp user={null} cloud={null} styles={THEMES.map((t) => t.key)} />
     : page === 'public' ? <PublicCard S={pub()} slug="george" resumeHref="https://careercards.app/share-card/resume" />
-    : <Landing onTry={() => { (window as unknown as { __EXAMPLE__?: boolean }).__EXAMPLE__ = true; setPage('app'); }} signInHref="https://careercards.app/login" />;
+    : <Landing onTry={() => { (window as unknown as { __EXAMPLE__?: boolean }).__EXAMPLE__ = true; setPage('app'); }} makeHref="https://careercards.app/app" />;
   return (
     <>
       {body}

@@ -57,7 +57,7 @@ export function ImportDialog({ open, tab, onClose }: { open: boolean; tab: Impor
     const f = files[0];
     try {
       // Signed in: Claude reads the file on the server. Otherwise, or if that is unavailable, the date-pattern parser has a go.
-      let why = user ? '' : 'Sign in and Claude reads the resume for you; for now the simple parser had a go.';
+      let why = '';
       if (user) {
         setBusy('Asking Claude to read ' + f.name + '…');
         const fd = new FormData(); fd.append('file', f);
@@ -80,7 +80,7 @@ export function ImportDialog({ open, tab, onClose }: { open: boolean; tab: Impor
     const err = await res.json().catch(() => ({})) as { error?: string; message?: string };
     byHeader(tr, (err.error === 'not-configured' ? 'Claude extraction is not set up here' : err.message || 'Claude could not read it') + ', so the columns were matched by header instead.');
   };
-  const readSheet = (tr: Tracker, mode: 'claude' | 'header') => (mode === 'claude' && user ? byClaude(tr) : Promise.resolve(byHeader(tr, user ? '' : 'Sign in and Claude reads any layout; for now the columns were matched by header.'))).catch(fail);
+  const readSheet = (tr: Tracker, mode: 'claude' | 'header') => (mode === 'claude' && user ? byClaude(tr) : Promise.resolve(byHeader(tr))).catch(fail);
   const onTracker = async (files: File[]) => { try { setBusy('Reading ' + files[0].name + '…'); const tr = await readTracker(files[0]); setTracker(tr); await readSheet(tr, 'claude'); } catch (e) { fail(e); } };
   const remap = (k: string, v: number) => { if (!tracker || !mapping) return; const map = { ...mapping.map, [k]: v }; setMapping({ ...mapping, map }); setData(trackerEvents(tracker.sheets[tracker.current], mapping.hi, map)); };
   const pickSheet = (name: string) => { if (!tracker) return; const tr = { ...tracker, current: name }; setTracker(tr); readSheet(tr, mapping ? 'header' : 'claude'); };
@@ -232,8 +232,7 @@ export function HelpDialog({ open, onClose }: { open: boolean; onClose: () => vo
         <p><b>Free agent.</b> When no role is current you&apos;re a free agent. The day count in the Free agency row runs from your layoff event if you&apos;ve added one, otherwise from the end of your last role. Add a job-hunt event (<i>+ Add → Event</i>) as you apply and interview; the free-agent card and the timeline pick them up. Not looking? Turn free agency off under <i>Profile → Free agency</i> and the pack is just your cards.</p>
         <p><b>Timeline.</b> Company spans sit above the line, job-hunt events sit on it. Drag to pan; pinch, <kbd>Ctrl</kbd>+scroll or double-click to zoom. &quot;Career&quot; fits everything, &quot;Free agency&quot; fits the job hunt.</p>
         <p><b>Import.</b> LinkedIn&apos;s data export (zip or CSVs), a resume (PDF, Word, text), or the spreadsheet you track applications in, whatever its layout. Every import shows a preview you can correct before saving.</p>
-        <p><b>Your page.</b> Sign in and give your card an address. It shows the career and never the job hunt, and it is private until you say otherwise.</p>
-        <p><b>Saving.</b> Automatic: in this browser, or in your account once you sign in.</p>
+        <p><b>Saving.</b> Automatic, in this browser. CareerCards is retired, so there are no accounts: use <i>Backup / restore</i> to keep a copy or move it to another browser.</p>
         <div className="dlg-foot"><button className="btn" onClick={onClose}>Close</button></div>
       </div>
     </Modal>

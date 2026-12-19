@@ -71,8 +71,7 @@ function Shell() {
         )}
         {trying && !migration && (
           <div className="banner">
-            <span>{sampleMode ? 'This is an example career to look around in. Whatever you change stays in this browser until you sign in.' : 'Your card lives in this browser. Sign in to keep it across devices and give it a page.'}</span>
-            <a className="btn primary sm" href="/login">Sign in</a>
+            <span>{sampleMode ? 'This is an example career to look around in. CareerCards is retired, so whatever you change stays in this browser.' : 'CareerCards is retired, so your card lives in this browser only. Use Backup / restore in the menu to keep a copy.'}</span>
             <button className="btn sm" onClick={dismissTrying}>Got it</button>
           </div>
         )}
@@ -82,12 +81,12 @@ function Shell() {
             <div className="scroller">
               <Deck />
               <Fold />
-              <SiteFoot signInHref={user ? null : '/login'} />
+              <SiteFoot signInHref={null} />
             </div>
           </section>
           <section className="view" hidden={view !== 'timeline'}>
             <Timeline active={view === 'timeline'} />
-            <SiteFoot signInHref={user ? null : '/login'} />
+            <SiteFoot signInHref={null} />
           </section>
         </main>
         {focusId && <Focus id={focusId} onClose={() => setFocusId(null)} />}
@@ -128,8 +127,6 @@ function Header() {
         <span className="secondary">
           <button className="btn" onClick={() => ui.openImport('linkedin')}>Import</button>
           <button className="btn" onClick={() => ui.openDrawer('profile')}>Profile</button>
-          <button className="btn" onClick={() => ui.openDrawer('share')}>Share</button>
-          {!user && <a className="btn" href="/login">Sign in</a>}
         </span>
         <StylePicker />
         <details className="menu" ref={menuRef} open={menu} onToggle={(e) => setMenu((e.target as HTMLDetailsElement).open)}>
@@ -140,8 +137,6 @@ function Header() {
             <div className="m-only">
               <button className="btn" onClick={() => ui.openImport('linkedin')}>Import</button>
               <button className="btn" onClick={() => ui.openDrawer('profile')}>Profile</button>
-              <button className="btn" onClick={() => ui.openDrawer('share')}>Share</button>
-              {!user && <a className="btn" href="/login">Sign in</a>}
               <hr />
             </div>
             {looking(S) && <button className="btn" onClick={() => ui.openDrawer('log')}>Job-hunt log</button>}

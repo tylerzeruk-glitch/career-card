@@ -91,7 +91,7 @@ export function PublicCard({ S, slug, resumeHref }: { S: State; slug: string; re
         <section className="row"><h2>Stat sheet</h2><div className="body"><ResumeButton href={resumeHref || '/u/' + slug + '/resume'} name={p.name} /><span className="hint">The same rows as this page, on one sheet.</span></div></section>
         {(p.email || p.linkedin) && <section className="row"><h2>Contact</h2><div className="body"><ul className="list inline">{p.email && <li><a href={'mailto:' + p.email}>{p.email}</a></li>}{p.linkedin && <li><a href={p.linkedin} target={p.linkedin === '#' ? undefined : '_blank'} rel="noopener" title={p.linkedin === '#' ? 'Example only' : undefined} onClick={p.linkedin === '#' ? (e) => e.preventDefault() : undefined}>LinkedIn</a></li>}</ul></div></section>}
       </div>
-      <SiteFoot signInHref="/login" contact={false} />
+      <SiteFoot signInHref={null} contact={false} />
       {focusId && <FocusView S={S} id={focusId} share onClose={() => setFocusId(null)} />}
     </div>
   );

@@ -15,7 +15,7 @@ export function Flag({ size = 22 }: { size?: number }) {
 const CONTACT_EMAIL = 'contact@careercards.app';
 
 /** The footer every page ends on. `signInHref` null hides the sign-in link (signed in); `contact` false drops the site's contact link (on someone's shared page it would read as a way to reach them). */
-export function SiteFoot({ signInHref = '/login', contact = true }: { signInHref?: string | null; contact?: boolean }) {
+export function SiteFoot({ signInHref = null, contact = true }: { signInHref?: string | null; contact?: boolean }) {
   return (
     <footer className="lfoot">
       <span><Flag size={14} /> CareerCards · © {new Date().getFullYear()}</span>

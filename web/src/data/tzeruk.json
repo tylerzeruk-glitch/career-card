@@ -1,0 +1,138 @@
+{
+ "data": {
+  "brand": {
+   "alight": 3,
+   "acme corp": 9,
+   "aon hewitt": 5
+  },
+  "roles": [
+   {
+    "id": "wzhsr6atmud3nfh5",
+    "end": "2026-07",
+    "code": "PEC",
+    "start": "2021-01",
+    "title": "Performance Excellence Consultant",
+    "reason": "",
+    "skills": [],
+    "bullets": [
+     "Helped lead end-to-end migration of 500+ enterprise clients to Alight's new CRM platform, managing project timelines, stakeholder communication, and go-live readiness across a complex, multi-workstream transformation.",
+     "Served as a primary liaison between client delivery leaders and internal product and engineering teams, translating field-level operational needs into product requirements and surfacing adoption blockers early.",
+     "Built and maintained standardized project documentation, migration playbooks, and process routines to drive consistency, reduce risk, and enable repeatable scale across client teams.",
+     "Advocated for both customer needs and internal constraints, navigating competing priorities to reach practical outcomes without compromising implementation quality or timelines."
+    ],
+    "company": "Alight",
+    "location": ""
+   },
+   {
+    "id": "9d1b7br6mud3nfh5",
+    "end": "2021-01",
+    "code": "CAM",
+    "start": "2014-01",
+    "title": "Control Account Manager",
+    "reason": "",
+    "skills": [],
+    "bullets": [
+     "Led end-to-end implementation projects for enterprise HR technology clients, from sales handoffs and requirements blueprinting through configuration, client acceptance testing, production go-live, and post-implementation support.",
+     "Acted as a leading point of contact for large market client-facing implementation work, managing relationships across executive sponsors, business owners, and technical teams to keep projects on track and stakeholders aligned.",
+     "Developed and maintained project plans, status reports, risk trackers, and milestone documentation, giving internal and external teams clear visibility into progress, dependencies, and open issues.",
+     "Reviewed technical requirements, performed gap and impact analysis, and coordinated systems configuration and testing; bridging the space between customer needs and technical delivery.",
+     "Led and developed a team of implementation professionals; conducted performance reviews, coached colleagues on growth and career development, and maintained a high-performance team culture."
+    ],
+    "company": "Alight",
+    "location": ""
+   },
+   {
+    "id": "18utqogdmud3nfh5",
+    "end": "2014-01",
+    "code": "TLS",
+    "start": "2012-01",
+    "title": "Team Lead / Senior Programmer",
+    "reason": "",
+    "skills": [
+     "SDLC"
+    ],
+    "bullets": [
+     "Managed a blended team of onshore and offshore programmers, overseeing capacity, delivery quality, and SDLC compliance across concurrent client implementation workstreams.",
+     "Served as the escalation point for client stakeholders on acceptance testing milestones, production schedules, and issue resolution - building trusted relationships across business and technical counterparts."
+    ],
+    "company": "Aon Hewitt",
+    "location": ""
+   },
+   {
+    "id": "jh6kgz8vmud3nfh5",
+    "end": "2012-01",
+    "code": "PAA",
+    "start": "2005-01",
+    "title": "Programmer Analyst Advanced",
+    "reason": "",
+    "skills": [
+     "SQL",
+     "SAS"
+    ],
+    "bullets": [
+     "Progressed from configuring and testing benefit interfaces and reports to owning high-complexity analysis, defect resolution, root cause analysis, and SQL/SAS development across enterprise client implementations.",
+     "Mentored junior team members and led training and project handoff activities as responsibilities expanded."
+    ],
+    "company": "Aon Hewitt",
+    "location": ""
+   }
+  ],
+  "profile": {
+   "name": "Tyler Zeruk",
+   "certs": [
+    {
+     "name": "PMP Certification",
+     "year": "In progress",
+     "issuer": "Project Management Institute"
+    }
+   ],
+   "email": "tyler.zeruk@gmail.com",
+   "avatar": "/snapshots/tzeruk/riso-{pair}.png",
+   "skills": [
+    "Project Management",
+    "People Management",
+    "Jira",
+    "MS Project",
+    "Alteryx",
+    "Smartsheet",
+    "ServiceNow",
+    "Office 365",
+    "Copilot",
+    "Claude",
+    "SQL",
+    "SAS"
+   ],
+   "summary": "Enterprise implementation manager with 20+ years of experience leading end-to-end software deployments for complex, large and mid-market companies. Expert at managing the full implementation lifecycle, from requirements through go-live support, while serving as a trusted point of contact for business and technical stakeholders. Proven track record driving large-scale platform migrations across hundreds of enterprise clients and translating customer needs into actionable product direction. Thrives in fast-moving, cross-functional environments where rigorous project management and deep client partnership are both expected.",
+   "targets": [
+    "Implementation Manager",
+    "Project Manager",
+    "Director",
+    "Consultant"
+   ],
+   "avatar90": "/snapshots/tzeruk/90s-{frame}.png",
+   "headline": "Team Player / Leader",
+   "linkedin": "https://www.linkedin.com/in/tylerzeruk/",
+   "location": "Fairfield County, CT",
+   "education": [
+    {
+     "years": "2012",
+     "degree": "M.S., Information Technology",
+     "school": "Quinnipiac University School of Business"
+    },
+    {
+     "years": "2005",
+     "degree": "B.S., Management Information Systems",
+     "school": "University of Connecticut School of Business"
+    }
+   ]
+  },
+  "settings": {
+   "theme": "chrome"
+  }
+ },
+ "styles": [
+  "chrome"
+ ],
+ "updated_at": "2026-10-09T20:32:55.058+00:00",
+ "visibility": "public"
+}

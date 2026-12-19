@@ -64,7 +64,7 @@ const GLOSSARY: [string, string][] = [
  * The front door for a visitor who is not signed in. `onTry` swaps in for the
  * link when the page runs without a server (the single-file preview).
  */
-export function Landing({ tryHref = '/app?example', signInHref = '/login', onTry }: { tryHref?: string; signInHref?: string; onTry?: () => void }) {
+export function Landing({ tryHref = '/app?example', makeHref = '/app', onTry }: { tryHref?: string; makeHref?: string; onTry?: () => void }) {
   const [base] = useState(heroState);
   // the stock the whole page is dealt in: picked from the pack further down; the hand follows
   const [era, setEra] = useState<CardTheme>('vintage');
@@ -91,7 +91,7 @@ export function Landing({ tryHref = '/app?example', signInHref = '/login', onTry
       <header className="lbar">
         <a className="wordmark" href="/"><Flag /><span>CareerCards</span></a>
         <nav>
-          <a className="btn primary" href={signInHref}>Sign in</a>
+          <a className="btn primary" href={makeHref}>Try it</a>
         </nav>
       </header>
 
@@ -101,10 +101,10 @@ export function Landing({ tryHref = '/app?example', signInHref = '/login', onTry
           <h1>Collect your career instead.</h1>
           <p>Every role you&apos;ve played, on its own card. Share the whole set at your own address.</p>
           <div className="cta">
-            <a className="btn primary lg" href={signInHref}>Make your pack</a>
+            <a className="btn primary lg" href={makeHref}>Make your pack</a>
             <a className="btn lg" {...tryProps}>Try it with an example</a>
           </div>
-          <div className="fine">Free. No account needed to try.<br />Sign in to keep your cards, share them, and get your portrait drawn.</div>
+          <div className="fine">CareerCards is retired, so there are no accounts any more.<br />The cards still work: everything you make stays in your browser.</div>
         </div>
         <div className="handwrap">
           {out && <div className="hand-dim" onClick={() => flip(out)} aria-hidden="true" />}
@@ -147,7 +147,7 @@ export function Landing({ tryHref = '/app?example', signInHref = '/login', onTry
         <Still S={S} />
       </section>
 
-      <SiteFoot signInHref={signInHref} />
+      <SiteFoot />
     </div>
   );
 }

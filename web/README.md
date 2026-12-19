@@ -1,5 +1,11 @@
 # CareerCards (web app)
 
+> **Retired (December 2026).** careercards.app is now a showcase. There are no accounts. The editor runs in the
+> visitor's browser only (local mode), and portrait drawing and Claude import are gone. `/u/tzeruk` is served from a
+> frozen copy (`src/data/tzeruk.json` with its portraits in `public/snapshots/tzeruk/`). Every other `/u/` address 404s.
+> The Supabase project is paused, and its keys are removed from Vercel. The notes below describe the site as it ran
+> before; the account routes they mention were deleted in the retiring commit.
+
 The Next.js version of CareerCards: the same cards, pack, resume rows and
 timeline as `../index.html`, plus accounts. It runs in two modes:
 
